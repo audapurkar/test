@@ -1,1 +1,6 @@
-abc
+app:
+  name: test-app
+  env: dev
+
+server:
+  port: 8080
